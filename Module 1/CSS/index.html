@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Community Event Portal</title>
+
+    <!-- Internal CSS Example -->
+    <style>
+        body{
+            background-color:#f4f4f4;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="mainHeader">
+        <h1 style="color:red;">Local Community Event Portal</h1>
+        <p>Connecting Residents Through Community Events</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="eventCard">
+        <h2>Welcome</h2>
+        <p>
+            Welcome to the Local Community Event Portal.
+            Stay updated with upcoming events and community activities.
+        </p>
+    </section>
+
+    <!-- Events Table -->
+    <section id="events" class="eventCard">
+        <h2>Upcoming Events</h2>
+
+        <table>
+            <tr>
+                <th>Event</th>
+                <th>Date</th>
+                <th>Venue</th>
+            </tr>
+
+            <tr>
+                <td>Community Meetup</td>
+                <td>10 June 2026</td>
+                <td>Town Hall</td>
+            </tr>
+
+            <tr>
+                <td>Workshop</td>
+                <td>15 June 2026</td>
+                <td>Library</td>
+            </tr>
+
+            <tr>
+                <td>Cultural Festival</td>
+                <td>20 June 2026</td>
+                <td>City Ground</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="eventCard">
+        <h2>Event Gallery</h2>
+
+        <table>
+            <tr>
+                <td>
+                    <img src="images/Community-meetup.jpg"
+                         alt="Community Meetup"
+                         title="Community Meetup"
+                         class="gallery-img">
+                    <p>Community Meetup</p>
+                </td>
+
+                <td>
+                    <img src="images/community-workshop.jpg"
+                         alt="Workshop"
+                         title="Workshop"
+                         class="gallery-img">
+                    <p>Workshop</p>
+                </td>
+
+                <td>
+                    <img src="images/cultural-festival.jpg"
+                         alt="Cultural Festival"
+                         title="Cultural Festival"
+                         class="gallery-img">
+                    <p>Cultural Festival</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/health-awareness-camp.jpg"
+                         alt="Health Camp"
+                         title="Health Camp"
+                         class="gallery-img">
+                    <p>Health Awareness Camp</p>
+                </td>
+
+                <td>
+                    <img src="images/Musicevent.jpg"
+                         alt="Music Event"
+                         title="Music Event"
+                         class="gallery-img">
+                    <p>Music Event</p>
+                </td>
+
+                <td>
+                    <img src="images/Sports-event.jpg"
+                         alt="Sports Event"
+                         title="Sports Event"
+                         class="gallery-img">
+                    <p>Sports Event</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="eventCard">
+        <h2>Event Registration</h2>
+
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email">
+
+            <label>Select Event</label>
+            <select>
+                <option>Community Meetup</option>
+                <option>Workshop</option>
+                <option>Cultural Festival</option>
+                <option>Sports Event</option>
+            </select>
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Enter Message"></textarea>
+
+            <button type="submit" class="cta-button">
+                Register
+            </button>
+        </form>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="eventCard">
+        <h2>Event Promo Video</h2>
+
+        <video controls>
+            <source src="video/promo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+    </section>
+
+    <!-- Community News -->
+    <section class="eventCard">
+        <h2>Community News</h2>
+
+        <div class="newsArticle">
+            The city council has announced several new community
+            programs this year. Residents are encouraged to participate
+            in sports competitions, cultural events, workshops, health
+            awareness camps, and volunteer activities. These initiatives
+            help strengthen community engagement and improve local
+            development.
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="eventCard">
+        <h2>Contact Us</h2>
+        <p>Email: community@portal.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+</body>
+</html>
